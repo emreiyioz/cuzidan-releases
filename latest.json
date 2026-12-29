@@ -1,0 +1,52 @@
+{
+ "version": "0.6.12",
+ "notes": [
+  {
+   "kind": "feature",
+   "text": [
+    "Yeni görünüm: aydınlık ve koyu tema, simgeli menü, renkli kategoriler ve hesap kartları. Özet ekranında önümüzdeki 60 gün ve paranın nereye gittiği görünür.",
+    "A new look: light and dark themes, a menu with icons, colored categories and account cards. The overview shows the next 60 days and where the money went."
+   ]
+  },
+  {
+   "kind": "feature",
+   "text": [
+    "Güncelleme düğmesi: yeni sürüm çıkınca Özet ekranında yazar, uygulamanın içinden indirilip kurulur. Dosyanın imzası önce doğrulanır.",
+    "Update button: the overview tells you about a new version, and you download and install it inside the app. Its signature is verified first."
+   ]
+  },
+  {
+   "kind": "improvement",
+   "text": [
+    "Telefonda altta dört simge ve ortada harcama ekleme düğmesi var, diğer sayfalar \"Diğer\"in altında.",
+    "The phone has four icons at the bottom with the button for a purchase in the middle; the other pages are under \"More\"."
+   ]
+  },
+  {
+   "kind": "improvement",
+   "text": [
+    "Hareketler günlere ayrıldı, her günün toplamı yanında yazıyor.",
+    "Transactions are grouped by day, each with its total."
+   ]
+  },
+  {
+   "kind": "improvement",
+   "text": [
+    "Telefon uygulaması kalıcı imzayla geliyor. Bu sürüm için eski uygulama bir kez silinip yeniden kurulur, sonrakiler üzerine kurulur.",
+    "The phone app now has its permanent signature. For this version the old app is removed and installed again once; later ones install over it."
+   ]
+  }
+ ],
+ "files": {
+  "exe": {
+   "size": 18640371,
+   "sha256": "02acba6dc599df0e47852f763298bc08b89b225a84e37cbd44b59f92975d1846",
+   "signature": "hXRh9tREo9O+ILElVSsHF6sOCytyYGgg91o1uy3uzlZePHFjhNaq1NZ0QY6oYbbv4qaGWFFnsCg1X98Ws+kYx0uZlg1D5jFN628LCNr1zzZEBNn4hb+oUkt5BD4Z8wYkZlYU71aHIr4gCHDE2l+lAeuhaDp6u2a2XmzuwApaIXAR7iBc2xxiGmsqfu5GdXmIVJ6/IlZgTGH4WYR7dXHuqtZbFRdp3bdDUD8nvgg1VB/o6BvNFQ1mFhFPWHkYWpSTKiqS14MI8qJroqM9TLvSzrqzGgehGd8eX8KvTPpYp4O1xUIMc5VFrQ/a4QaBrJCO80MvOLxXi09TQRIoRDA32dqo0gKatm1+Q5ZisRbfz1J1k/0pD9piaSAvvFMoPCtNaH5RqrFh6QDaLWUGk8TVcV3pcAFC1TMEm4oLh9Qp/ZUzzdFX+8jITyx6Ut4rbfNo+maG8Obehy8LQSBtZGe3o1B2pZUlFDlTQ6sZREKU+cgRET9Kxa5dWCsV9hUTYF23"
+  },
+  "apk": {
+   "size": 24011022,
+   "sha256": "2a42b736d973e43fd26de220db2fc6672e5a3d8417125d432212e8a917564170",
+   "signature": "HrKkywSt256useJUCophkk9YZGDrGyJ4VpLiqf9L7NiJ/F2Mke8xN6DVl7ruTQ32TM9DozMIHMUilBiOv8vDxvIJXNjrwfq5q571suyl70Bi25d4wZv25ZNZJFJUuYxL2+XokQ5xyTw6RNMTwl/TSdjilTJf83DPuLcIQy8jw4OuGjQhQqyoSYn/QY0HO+tGF9wUvwg7V2OUwSmHYaMBbCUoY8Vud9SlFkzYnlzCR3gNkOjmMMWP49+dNcDoARP27m77eZ9jatTvaCWWEUrlXdXVU0OJn//bTL6v6pu+9+AtEF8pdqIEGnmPd8RLkMB51I0lMGXEXumzSvguGKlBCjmUA+cZ99d6Jwp9LoMgJ3LCOHNJCM0o/WRuzs9lqFBJtoQJZGlvSeyckhouYuUC5GKVXlvSZFOppLh4Q0IKx4Vk5MKCRGP89c9CR60DY3mHEWfrAQzQXLdcgTEhrH5ikT6cg2xKWAWrRLUN24sPv8hOuxDTudzo3PeunyjymRPr"
+  }
+ }
+}
